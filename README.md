@@ -1,6 +1,6 @@
 # Neutrino MSW Propagation in HMXB Stellar Winds – Proof of Concept
 
-**Repository**: neutrino-msw-hmxb-wind  
+**Repository**: Orbital-Phase-Resolved-Neutrino-Flavor-Oscillations  
 **Author**: P. M. Deshmukh  
 **Date**: March 2025  
 **Purpose**: Demonstrate numerical integration of 2-flavor neutrino flavor evolution through a radiation-driven (CAK) stellar wind envelope, modulated by the MSW effect, with binary stability informed by the Param Expansion Response Function (ζ↑).

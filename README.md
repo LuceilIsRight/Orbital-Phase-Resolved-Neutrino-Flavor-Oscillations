@@ -1,7 +1,7 @@
 # Neutrino MSW Propagation in HMXB Stellar Winds – Proof of Concept
 
 **Repository**: neutrino-msw-hmxb-wind  
-**Author**: Luce  
+**Author**: P. M. Deshmukh  
 **Date**: March 2025  
 **Purpose**: Demonstrate numerical integration of 2-flavor neutrino flavor evolution through a radiation-driven (CAK) stellar wind envelope, modulated by the MSW effect, with binary stability informed by the Param Expansion Response Function (ζ↑).
 
@@ -41,7 +41,7 @@ $$
 
 - **Binary Stability**  
   The unified ζ↑ exponent yields ζ↑ ≈ –0.833 (more negative than the paper example –0.364 due to conservative tuning of magnetic braking strength).  
-  Using ζ_ad ≈ –0.331 (from Table 2, SAO 106989), the stability ratio is
+  Using $$ ζ_ad ≈ –0.331$$ (from SAO 106989 Data), the stability ratio is
 
 $$
   M = \frac{\zeta_{\uparrow}}{\zeta_{\rm ad}} \approx 2.52 > 1

@@ -66,4 +66,4 @@ Future extensions: 3-flavor treatment, orbital phase dependence, energy scans, a
 
 **Citation suggestion** (if used in a paper/note):
 
-> P.M. Deshmukh. (2025). Neutrino MSW Propagation in HMXB Stellar Winds – Proof of Concept. GitHub: [your-repo-link].
+> P.M. Deshmukh. (2025). Neutrino MSW Propagation in HMXB Stellar Winds – Proof of Concept. GitHub: [(https://github.com/LuceilIsRight/Orbital-Phase-Resolved-Neutrino-Flavor-Oscillations)].

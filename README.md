@@ -49,6 +49,9 @@ $$
 
   → dynamical instability → high likelihood of runaway mass transfer or common-envelope evolution, consistent with short-period HMXB progenitors.
 
+  <img width="1125" height="825" alt="image" src="https://github.com/user-attachments/assets/2399d9fb-a161-40d8-8a45-69b68c9a9ee8" />
+
+
 ### Implementation Notes
 
 - **Integrator**: 4th-order Runge–Kutta (RK4) with adaptive step control and unitarity monitoring

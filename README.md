@@ -43,7 +43,7 @@ $$
   The unified ζ↑ exponent yields ζ↑ ≈ –0.833 (more negative than the paper example –0.364 due to conservative tuning of magnetic braking strength).  
   Using ζ_ad ≈ –0.331 (from Table 2, SAO 106989), the stability ratio is
 
-  $$
+$$
   M = \frac{\zeta_{\uparrow}}{\zeta_{\rm ad}} \approx 2.52 > 1
   $$
 

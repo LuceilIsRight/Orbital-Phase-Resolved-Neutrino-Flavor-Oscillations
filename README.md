@@ -52,6 +52,7 @@ $$
   <img width="1125" height="825" alt="image" src="https://github.com/user-attachments/assets/2399d9fb-a161-40d8-8a45-69b68c9a9ee8" />
 
 
+
 ### Stellar Density Mapping
 
 The electron density profile $n_e(r)$ along the neutrino line-of-sight constitutes the primary "Matter Barrier" responsible for MSW flavor conversion. In this proof-of-concept, we model the wind using the standard Castor–Abbott–Klein (CAK) β-velocity law with additional physical constraints derived from the ζ↑ framework.

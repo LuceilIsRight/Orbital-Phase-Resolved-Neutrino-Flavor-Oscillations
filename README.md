@@ -52,6 +52,45 @@ $$
   <img width="1125" height="825" alt="image" src="https://github.com/user-attachments/assets/2399d9fb-a161-40d8-8a45-69b68c9a9ee8" />
 
 
+### Stellar Density Mapping
+
+The electron density profile $n_e(r)$ along the neutrino line-of-sight constitutes the primary "Matter Barrier" responsible for MSW flavor conversion. In this proof-of-concept, we model the wind using the standard Castor–Abbott–Klein (CAK) β-velocity law with additional physical constraints derived from the ζ↑ framework.
+
+The radial density is computed as:
+
+$$
+\rho(r) = \frac{\dot{M}}{4\pi r^2 v(r)}, \quad n_e(r) = \frac{\rho(r)}{\mu_e m_p}
+$$
+
+where the velocity follows
+
+$$
+v(r) = v_\infty \left(1 - \frac{R_*}{r}\right)^\beta
+$$
+
+with $\beta = 0.8$, $v_\infty = 400\,\rm km\,s^{-1}$, and $\dot{M}$ scaled by the stability exponent ζ↑:
+
+$$
+\dot{M} = \dot{M}_0 \cdot \max\left(0.05,\, 1 + 0.3 \cdot \max(-1, \zeta_\uparrow / -0.3)\right)
+$$
+
+To prevent numerical singularities near the photosphere, we impose:
+
+- Minimum velocity floor: $1 - R_*/r \ge 5\times 10^{-3}$
+- Density cap: $n_e(r) \le 10^{10}\,\rm cm^{-3}$
+- Hard cutoff: $n_e(r) = 10^6\,\rm cm^{-3}$ for $r < 1.2 R_*$
+
+The line-of-sight density is evaluated using cylindrical impact parameter geometry:
+
+$$
+r(x) = \sqrt{x^2 + b^2}, \quad b = k \cdot R_{\rm donor}
+$$
+
+where $k \in [50, 300]$ spans distant (weak MSW) to core-proximate (strong MSW) trajectories.
+
+This mapping shows excellent sensitivity: at $b = 50\,R_{\rm donor}$, the integrated column density produces resonant flavor conversion ($P_{ee} \approx 0.42$), while at $b \ge 150\,R_{\rm donor}$ the matter potential becomes negligible and vacuum oscillations dominate.
+
+
 ### Implementation Notes
 
 - **Integrator**: 4th-order Runge–Kutta (RK4) with adaptive step control and unitarity monitoring
